@@ -1,0 +1,62 @@
+[
+  {
+    "course": "Java Collections",
+    "prerequisite": "Java Basics",
+    "duration": "2 Weeks",
+    "difficulty": "Beginner"
+  },
+  {
+    "course": "JDBC",
+    "prerequisite": "Java Collections",
+    "duration": "2 Weeks",
+    "difficulty": "Intermediate"
+  },
+  {
+    "course": "Spring Boot",
+    "prerequisite": "JDBC",
+    "duration": "4 Weeks",
+    "difficulty": "Intermediate"
+  },
+  {
+    "course": "REST APIs",
+    "prerequisite": "Spring Boot",
+    "duration": "2 Weeks",
+    "difficulty": "Intermediate"
+  },
+  {
+    "course": "SQL Advanced",
+    "prerequisite": "SQL Basics",
+    "duration": "3 Weeks",
+    "difficulty": "Intermediate"
+  },
+  {
+    "course": "Python for AI",
+    "prerequisite": "Python Basics",
+    "duration": "4 Weeks",
+    "difficulty": "Beginner"
+  },
+  {
+    "course": "Machine Learning",
+    "prerequisite": "Python for AI",
+    "duration": "6 Weeks",
+    "difficulty": "Advanced"
+  },
+  {
+    "course": "HTML & CSS",
+    "prerequisite": "None",
+    "duration": "2 Weeks",
+    "difficulty": "Beginner"
+  },
+  {
+    "course": "JavaScript",
+    "prerequisite": "HTML & CSS",
+    "duration": "4 Weeks",
+    "difficulty": "Intermediate"
+  },
+  {
+    "course": "React",
+    "prerequisite": "JavaScript",
+    "duration": "5 Weeks",
+    "difficulty": "Advanced"
+  }
+]
